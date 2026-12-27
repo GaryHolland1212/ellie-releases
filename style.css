@@ -20,7 +20,7 @@ main,
 main {
   background:
     linear-gradient(90deg, #142e2c 0%, #1b3430f2 23%, #263d3540 53%, transparent 70%),
-    url(portrait.webp) right center/auto max(100%, 58vw) no-repeat,
+    url(portrait.webp?v=0.3.11) right center/auto max(100%, 58vw) no-repeat,
     #203931;
   display: flex;
   align-items: center;
@@ -29,11 +29,9 @@ article {
   margin-left: 9vw;
 }
 svg,
-.kicker,
 h1 span {
   color: #f6c665;
 }
-.kicker,
 small {
   text-transform: uppercase;
   font: 700 12px system-ui;
@@ -228,11 +226,6 @@ summary,
 .modes button {
   font-size: 13px;
 }
-#start p {
-  max-width: 275px;
-  font-size: 14px;
-  margin: 7px;
-}
 .hit {
   text-shadow: 0 1px 4px #000;
 }
@@ -358,18 +351,12 @@ summary,
   .modes {
     margin-top: 6px;
   }
-  .kicker {
-    font-size: 10px;
-  }
-  #start p {
-    display: none;
-  }
 }
 @media (orientation: portrait) {
   main {
     background:
       linear-gradient(0deg, #16322f 23%, transparent 74%),
-      url(portrait.webp) 52% top/auto 77% no-repeat,
+      url(portrait.webp?v=0.3.11) 52% top/auto 77% no-repeat,
       #16322f;
     align-items: flex-end;
   }
