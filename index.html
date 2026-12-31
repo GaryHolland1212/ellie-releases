@@ -1,29 +1,41 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta name="ellie-release" content="0.3.11" />
+    <meta name="ellie-release" content="0.3.12" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <link rel="icon" href="portrait.webp?v=0.3.11" />
+    <link rel="icon" href="portrait.webp?v=0.3.12" />
     <title>Ellie at Home</title>
-    <link rel="stylesheet" href="style.css?v=0.3.11" />
+    <link rel="stylesheet" href="style.css?v=0.3.12" />
   </head>
-  <body>
+  <body class="in-garden">
     <canvas id="world"></canvas>
     <section id="hud"></section>
     <main id="cover">
+      <div id="garden"><canvas aria-hidden="true" width="1600" height="1000"></canvas></div>
+      <div id="visitors"></div>
+      <button id="speaker" data-type="button" data-value="audio" aria-keyshortcuts="M" aria-label="Sound on" hidden>
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 12h5l7-6v20l-7-6H3z" />
+          <path class="loud" d="M20 11q5 5 0 10m4-14q9 9 0 18" />
+          <path class="quiet" d="m20 12 8 8m-8 0 8-8" />
+        </svg>
+      </button>
+      <div id="salute" aria-live="polite"></div>
       <article>
         <svg width="70" height="47" viewBox="0 0 70 47" fill="currentColor" aria-hidden="true">
-          <path d="M25 28Q35 12 45 28Q57 44 41 41Q35 39 29 41Q13 44 25 28" />
+          <g id="paw"><path d="M25 28Q35 12 45 28Q57 44 41 41Q35 39 29 41Q13 44 25 28" />
           <ellipse cx="29" cy="12" rx="5" ry="8" transform="rotate(-12 29 12)" />
           <ellipse cx="42" cy="12" rx="5" ry="8" transform="rotate(12 42 12)" />
           <ellipse cx="17" cy="22" rx="5" ry="7" transform="rotate(-24 17 22)" />
-          <ellipse cx="54" cy="22" rx="5" ry="7" transform="rotate(24 54 22)" />
+          <ellipse cx="54" cy="22" rx="5" ry="7" transform="rotate(24 54 22)" /></g>
         </svg>
         <h1>Ellie<br /><span>at Home</span></h1>
-        <div id="start">Waking Ellie…</div>
+        <div id="start"><div class="garden-wait" role="status">Fetch, Ellie!<div aria-hidden="true">
+          <svg viewBox="0 0 70 47"><use href="#paw"/></svg><svg viewBox="0 0 70 47"><use href="#paw"/></svg><svg viewBox="0 0 70 47"><use href="#paw"/></svg><svg viewBox="0 0 70 47"><use href="#paw"/></svg><svg viewBox="0 0 70 47"><use href="#paw"/></svg><svg viewBox="0 0 70 47"><use href="#paw"/></svg>
+        </div></div></div>
       </article>
     </main>
-    <script src="play.js?v=0.3.11"></script>
+    <script src="play.js?v=0.3.12"></script>
   </body>
 </html>
